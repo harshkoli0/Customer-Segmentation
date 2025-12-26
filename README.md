@@ -1,10 +1,12 @@
 # 🧠 Customer Segmentation System
 
-### AI-Powered Marketing Intelligence using Machine Learning
+###  Understand Customer Behavior with AI
 
 This project is a **Customer Segmentation System** built using **K-Means Clustering** and deployed with **Streamlit**.  
 It helps businesses understand customer behavior based on **Annual Income** and **Spending Score**, enabling **data-driven marketing strategies**.
 
+
+Live Demo ▶️ https://understandcustomerbehaviorwithai.streamlit.app/
 ---
 
 ## 🚀 Features
@@ -51,3 +53,4 @@ Customer-Segmentation/
 ├── Mall_Customers (2).csv # Dataset
 ├── requirements.txt # Dependencies
 └── README.md # Project documentation
+
